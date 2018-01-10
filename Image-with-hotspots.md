@@ -19,4 +19,23 @@ Create a page showing an image with two hotspots.  When the user hovers over the
 5.  https://www.w3schools.com/tags/tag_map.asp  
 
 ## Acceptance criteria
+This is what you are aiming for:  
+
+![Requirements](https://s3.eu-west-2.amazonaws.com/aws-futurecoders-files/PictureFiles+for+GitHub+Pages/Examples.jpg)
+
+Pop up on left to display when first hotspot rolled over.  
+Pop up on right to display when second hotspot rolled over.  
+
+## Documentation
+
+### Program details
+Name of program:  
+Creator:  
+Version 1 creation date:  
+Description: An HTML page with text, image and hotspots  
+Technologies:  HTML/CSS/Javascript  
+### New features added since creation:
+
+Feature 1 description:
+Feature 1 v1 date:
 
