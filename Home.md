@@ -4,4 +4,4 @@ Each project contains requirements, instructions, links to online learning and a
 
 ## Select your project:
 
-Image with hotspots
+[Image with hotspots](image-with-hotspots)  
