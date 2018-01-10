@@ -1,3 +1,5 @@
+# Create a page containing an image with hotspots
+
 ## Requirements
 
 ## Instructions
