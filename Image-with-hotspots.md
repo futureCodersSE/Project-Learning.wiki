@@ -26,11 +26,12 @@ This is what you are aiming for:
 Pop up on left to display when first hotspot rolled over.  
 Pop up on right to display when second hotspot rolled over.  
 
-## Documentation
+## Documentation for README.md
 
 ### Program details
 Name of program:  
 Creator:  
+Link to gitHub repository:  
 Version 1 creation date:  
 Description: An HTML page with text, image and hotspots  
 Technologies:  HTML/CSS/Javascript  
