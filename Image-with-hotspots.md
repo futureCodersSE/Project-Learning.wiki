@@ -30,7 +30,7 @@ https://upload.wikimedia.org/wikipedia/commons/8/86/Himalayan_Monal_on_Snow.jpg
 ## Acceptance criteria
 This is what you are aiming for:  
 
-![Requirements](https://s3.eu-west-2.amazonaws.com/aws-futurecoders-files/PictureFiles+for+GitHub+Pages/Examples.jpg)
+[Requirements](https://s3.eu-west-2.amazonaws.com/aws-futurecoders-files/PictureFiles+for+GitHub+Pages/Examples.jpg)
 
 Pop up on left to display when first hotspot rolled over.  
 Pop up on right to display when second hotspot rolled over.  
