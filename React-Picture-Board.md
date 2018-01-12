@@ -32,7 +32,7 @@ http://art.thewalters.org/images/art/large/l_ps1_421514_3qtr_dd_t09.jpg
 ## Acceptance criteria
 This is what you are aiming for:  
 
-![Requirements](https://s3.eu-west-2.amazonaws.com/aws-futurecoders-files/PictureFiles+for+GitHub+Pages/PictureBoard-Example.jpg)
+![Example React JS](https://s3.eu-west-2.amazonaws.com/aws-futurecoders-files/PictureFiles+for+GitHub+Pages/React-JS-Examples.jpg)
 
 
 ## Documentation for README.md
