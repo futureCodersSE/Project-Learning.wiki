@@ -30,7 +30,7 @@ http://art.thewalters.org/images/art/large/l_ps1_421514_3qtr_dd_t09.jpg
 4,5,6.  React reference:  https://reactjs.org/docs/react-component.html  
 
 ## Acceptance criteria
-This is what you are aiming for:  
+This is what you are aiming for with modal pop-ups (picture to be added) when hovered over:  
 
 ![Example React JS](https://s3.eu-west-2.amazonaws.com/aws-futurecoders-files/PictureFiles+for+GitHub+Pages/React-JS-Examples.jpg)
 
