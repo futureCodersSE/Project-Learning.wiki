@@ -1,0 +1,1 @@
+Make a picture board with a grid containing six pictures using React.
