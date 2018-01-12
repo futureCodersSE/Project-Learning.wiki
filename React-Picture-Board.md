@@ -1,4 +1,4 @@
-# Create a page containing an image with hotspots
+# Create a picture board with modal pop-ups using React
 
 ## Requirements
 
@@ -32,7 +32,7 @@ http://art.thewalters.org/images/art/large/l_ps1_421514_3qtr_dd_t09.jpg
 ## Acceptance criteria
 This is what you are aiming for:  
 
-![Requirements](https://s3.eu-west-2.amazonaws.com/aws-futurecoders-files/PictureFiles+for+GitHub+Pages/ImageHotSpot-Example.jpg)
+![Requirements](https://s3.eu-west-2.amazonaws.com/aws-futurecoders-files/PictureFiles+for+GitHub+Pages/PictureBoard-Example.jpg)
 
 
 ## Documentation for README.md
@@ -42,8 +42,8 @@ Name of program:
 Creator:  
 Link to gitHub repository:  
 Version 1 creation date:  
-Description: An HTML page with text, image and hotspots  
-Technologies:  HTML/CSS/Javascript  
+Description: An HTML page with six images in two rows of three, each displays image in modal pop-up when hovered over and pop-up disappears when cursor moved away.  
+Technologies:  React/node.js  
 ### New features added since creation:
 
 Feature 1 description:
