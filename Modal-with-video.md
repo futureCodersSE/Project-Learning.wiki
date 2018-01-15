@@ -1,7 +1,6 @@
-# Create an image button for a modal pop-up containing a video that will play when modal is displayed.
+## Requirements
 
-## User story
-
+Create an image button for a modal pop-up containing a video that will play when modal is displayed.
 
 ## Instructions
   
