@@ -3,5 +3,15 @@
 Each project contains requirements, instructions, links to online learning and a set of acceptance criteria.  
 
 ## Select your project:
+### HTML/CSS
+[Image with hotspots](image-with-hotspots) 
 
-[Image with hotspots](image-with-hotspots)  
+### Javascript
+[Javascript picture board](javascript-picture-board)
+
+### React 
+[React picture board](react-picture-board)
+
+### Java
+[Java conversation app](java-conversation-app)
+
