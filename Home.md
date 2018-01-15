@@ -5,6 +5,7 @@ Each project contains requirements, instructions, links to online learning and a
 ## Select your project:
 ### HTML/CSS
 [Image with hotspots](image-with-hotspots) 
+[Splash screen page](splash-screen-page)  
 
 ### Javascript
 [Javascript picture board](javascript-picture-board)  
