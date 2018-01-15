@@ -18,17 +18,27 @@ Write an app in Java, called JavaParrot that will ask the user if they want to w
 ## Acceptance criteria
 This is what you are aiming for:  
 
-Would you like to share your thoughts or feelings about this artwork?  
-Yes  
-Great!  Go ahead, we are listening.  
-This is the text from the user.  These are my thoughts and feelings about the bird image.  I really like it.  It is not a natural image but the colours are cheerful.  
-This is what you said, you can start again if you wish:  "This is the text from the user.  These are my thoughts and feelings about the bird image.  I really like it.  It is not a natural image but the colours are cheerful."  Would you like to start again?  
-Yes  
-Great!  Go ahead, we are listening.  
-This is the second attempt text from the user.  These are my second attempt thoughts and feelings about the bird image.  I really like it.  It is not a natural image but the colours are bright.  
-This is what you said, you can start again if you wish:  "This is the second attempt text from the user.  These are my second attempt thoughts and feelings about the bird image.  I really like it.  It is not a natural image but the colours are bright."  Would you like to start again?  
-No  
-Your thoughts and feelings have been recorded.  
+System.out.println:  Would you like to share your thoughts or feelings about this artwork?  
+  
+User: Yes  
+  
+System.out.println: Great!  Go ahead, we are listening.  
+  
+User: This is the text from the user.  These are my thoughts and feelings about the bird image.  I really like it.  It is not a natural image but the colours are cheerful.  
+  
+System.out.println:  This is what you said, you can start again if you wish:  "This is the text from the user.  These are my thoughts and feelings about the bird image.  I really like it.  It is not a natural image but the colours are cheerful."  Would you like to start again?  
+  
+User:  Yes  
+  
+System.out.println:  Great!  Go ahead, we are listening.  
+  
+User:  This is the second attempt text from the user.  These are my second attempt thoughts and feelings about the bird image.  I really like it.  It is not a natural image but the colours are bright.  
+  
+System.out.println:  This is what you said, you can start again if you wish:  "This is the second attempt text from the user.  These are my second attempt thoughts and feelings about the bird image.  I really like it.  It is not a natural image but the colours are bright."  Would you like to start again?  
+  
+User:  No  
+  
+System.out.println: Your thoughts and feelings have been recorded.  
 
 ## Documentation for README.md
 
