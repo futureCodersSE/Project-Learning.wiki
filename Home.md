@@ -8,6 +8,7 @@ Each project contains requirements, instructions, links to online learning and a
 
 ### Javascript
 [Javascript picture board](javascript-picture-board)
+[Modal with video](modal-with-video)
 
 ### React 
 [React picture board](react-picture-board)
