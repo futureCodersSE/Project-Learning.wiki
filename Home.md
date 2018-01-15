@@ -7,12 +7,12 @@ Each project contains requirements, instructions, links to online learning and a
 [Image with hotspots](image-with-hotspots) 
 
 ### Javascript
-[Javascript picture board](javascript-picture-board)
-[Modal with video](modal-with-video)
+[Javascript picture board](javascript-picture-board)  
+[Modal with video](modal-with-video)  
 
 ### React 
-[React picture board](react-picture-board)
+[React picture board](react-picture-board)  
 
 ### Java
-[Java conversation app](java-conversation-app)
+[Java conversation app](java-conversation-app)  
 
