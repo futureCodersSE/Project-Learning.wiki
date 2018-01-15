@@ -2,13 +2,13 @@
 
 ## Requirements
 
-Using HTML/CSS/Javascript, create a page showing a grid of six images (two rows of three).  When the user hovers over an image in a desktop browser, the image displays at a 1.5 times larger scale in a modal pop-up.  When the user moves the cursor away from the image, the modal will close.  
+Using HTML/CSS/Javascript, create a page showing a grid of six images (two rows of three).  When the user clicks on an image in a desktop browser, the image displays at a 1.5 times larger scale in a modal pop-up.  When the user clicks the close button in the modal, the modal will close.  
 
 # Create a picture board with modal pop-ups using React
 
 ## Requirements
 
-Using Javascript, create a page showing a grid of six images (two rows of three).  When the user clicks on an image in a desktop browser, the image displays at a 1.5 times larger scale in a modal pop-up.  When the user moves the cursor away from the image, the modal will close.  
+Using Javascript, create a page showing a grid of six images (two rows of three).  When the user clicks on an image in a desktop browser, the image displays at a 1.5 times larger scale in a modal pop-up.  When the user clicks on the close button in the modal, the modal will close.  
 
 ### URLs for six images:
   
@@ -32,7 +32,7 @@ http://art.thewalters.org/images/art/large/l_ps1_421514_3qtr_dd_t09.jpg
 Embedded in instructions for learning
 
 ## Acceptance criteria
-This is what you are aiming for with modal pop-ups (picture to be added) when hovered over:  
+This is what you are aiming for with modal pop-ups (picture to be added) when clicked on:  
 
 ![Example React JS](https://s3.eu-west-2.amazonaws.com/aws-futurecoders-files/PictureFiles+for+GitHub+Pages/React-JS-Examples.jpg)
 
