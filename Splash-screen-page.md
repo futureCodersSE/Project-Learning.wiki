@@ -1,24 +1,28 @@
 # Create an HTML page to act as a splash screen for a web app.
 
-## User story
-
+## Requirements
+Show a splash screen page with a heading and a picture.  The page will show for three seconds before loading the main app page.  If the user clicks on the image before the 3 seconds are up then it goes straight to the main app page without waiting.
 
 ## Instructions
-  
-1.  Work through the [w3schools Javascript tutorials](https://www.w3schools.com/js/default.asp) up to JS Functions.  
-2.  Work through the [w3schools tutorials on HTML Blocks](https://www.w3schools.com/html/html_blocks.asp) then continue through JS Class.  
-3.  Read through the [HTML Video Tag](https://www.w3schools.com/tags/tag_video.asp) reference page and the [HTML Audio/Video DOM](https://www.w3schools.com/tags/av_met_play.asp) reference page to learn how to display a video and to use javascript to play it when you need to play it (ie when the pop-up is displayed and to pause it when the pop-up is closed.   
-3.  Create a new page in HTML/CSS that has a <div> block containing a video (https://s3.eu-west-2.amazonaws.com/aws-futurecoders-files/PictureFiles+for+GitHub+Pages/Maggy-why-volunteer-start-to-33s.mp4).  Set the video to start to play when the pop-up displays and to pause when the pop-up is closed.  
-5.  Look through [How to CSS/JS Modal](https://www.w3schools.com/howto/howto_css_modals.asp)  
-6.  Create a new page in HTML/CSS with a picture box and a modal containing a video.  Add javascript so that when the user clicks on the picture, the video pops up in a modal and starts to play.  If the user clicks on the close button then the modal will close and the video will pause/stop.  
+1.  Learn enough about HTML to create a page with a heading, some text and an image on it.  
+2.  Learn how to put your page content into <div> blocks to improve the layout, create a page with a text block containing a heading and some text, and an image block containing the image.  
+3.  Learn how to add a pop up so that when the user clicks anywhere on the image, a pop-up is displayed.  
+4.  Learn how to move your CSS code to another file so that HTML and CSS are stored separately.  
+5.  Learn how to add a link to an image to load a new page.
+6.  Learn how to use a META tag to get a page to automatically load a new page after a set amount of time.  
 
 ## Links to online learning
-Embedded in instructions
+1.  https://www.w3schools.com/html/html_intro.asp complete Introduction through to Images  
+2.  https://www.w3schools.com/html/html_blocks.asp   
+3.  https://www.w3schools.com/howto/howto_js_popup.asp  
+4.  Revisit https://www.w3schools.com/html/html_css.asp and move your CSS out of your HTML code   
+5.  https://www.w3schools.com/html/html_links.asp
+6.  Try adding this:  <meta http-equiv="refresh" content="5;URL='main.html'" /> to the <head></head> part of your HTML page.
 
 ## Acceptance criteria
 This is what you are aiming for with modal pop-up to show when clicked and autoplay the video:  
 
-![Modal with video](https://s3.eu-west-2.amazonaws.com/aws-futurecoders-files/PictureFiles+for+GitHub+Pages/Modal-with-video.jpg)
+![Splash screen](https://s3.eu-west-2.amazonaws.com/aws-futurecoders-files/PictureFiles+for+GitHub+Pages/Splash-Screen-example.jpg)
 
 ## Documentation for README.md
 
