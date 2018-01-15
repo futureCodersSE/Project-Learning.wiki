@@ -31,8 +31,8 @@ Name of program:
 Creator:  
 Link to gitHub repository:  
 Version 1 creation date:  
-Description: An HTML page with six images in two rows of three, each displays image in modal pop-up when hovered over and pop-up disappears when cursor moved away.  
-Technologies:  React/node.js  
+Description: An HTML splash screen which navigates to the main page after 3 seconds or when the page's image is clicked on.  
+Technologies:  HTML/CSS 
 ### New features added since creation:
 
 Feature 1 description:
