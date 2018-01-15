@@ -44,7 +44,7 @@ Name of program:
 Creator:  
 Link to gitHub repository:  
 Version 1 creation date:  
-Description: An HTML page with six images in two rows of three, each displays image in modal pop-up when hovered over and pop-up disappears when cursor moved away.  
+Description: An HTML page with six images in two rows of three, each displays image in modal pop-up when image is clicked and pop-up disappears when close button clicked.  
 Technologies:  HTML/CSS/Javascript
   
 ### New features added since creation:
