@@ -17,7 +17,8 @@ Show a splash screen page with a heading and a picture.  The page will show for 
 3.  https://www.w3schools.com/howto/howto_js_popup.asp  
 4.  Revisit https://www.w3schools.com/html/html_css.asp and move your CSS out of your HTML code   
 5.  https://www.w3schools.com/html/html_links.asp
-6.  Try adding this:  <meta http-equiv="refresh" content="5;URL='main.html'" /> to the <head></head> part of your HTML page.
+6.  Try adding this:  &lt;meta http-equiv="refresh" content="5;URL='main.html'" /> to the &lt;head>
+&lt;/head> part of your HTML page.
 
 ## Acceptance criteria
 This is what you are aiming for with modal pop-up to show when clicked and autoplay the video:  
