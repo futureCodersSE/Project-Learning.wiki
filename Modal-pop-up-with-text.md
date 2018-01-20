@@ -25,7 +25,7 @@ Name of program:
 Creator:  
 Link to gitHub repository:  
 Version 1 creation date:  
-Description: An HTML page with an image which when clicked on shows a modal pop-up with a video.  Video starts playing on show and stops on close.  
+Description: An HTML page with an image which when clicked on shows a modal pop-up with some text and an image. Modal closes when close button clicked.  
 Technologies:  HTML/CSS/Javascript  
 ### New features added since creation:
 
