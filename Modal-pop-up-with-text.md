@@ -16,7 +16,7 @@ Embedded in instructions
 ## Acceptance criteria
 This is what you are aiming for with modal pop-up to show when clicked and autoplay the video:  
 
-![Modal with video](https://s3.eu-west-2.amazonaws.com/aws-futurecoders-files/PictureFiles+for+GitHub+Pages/Modal-with-video.jpg)
+![ModalWithText](https://s3.eu-west-2.amazonaws.com/aws-futurecoders-files/PictureFiles+for+GitHub+Pages/ModalWithText.jpg)
 
 ## Documentation for README.md
 
