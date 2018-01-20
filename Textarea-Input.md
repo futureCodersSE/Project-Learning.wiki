@@ -26,7 +26,7 @@ Creator:
 Link to gitHub repository:  
 Version 1 creation date:  
 Description: An HTML page with a textarea where the user can enter text and click to copy that text into a div block  
-Technologies:  HTML/CSS 
+Technologies:  HTML/CSS/Javascript  
 ### New features added since creation:
 
 Feature 1 description:
