@@ -10,6 +10,8 @@ Each project contains requirements, instructions, links to online learning and a
 ### Javascript
 [Javascript picture board](javascript-picture-board)  
 [Modal with video](modal-with-video)  
+[Modal popup with text](modal-popup-with-text)
+[Textarea Input](textarea-input)
 
 ### React 
 [React picture board](react-picture-board)  
