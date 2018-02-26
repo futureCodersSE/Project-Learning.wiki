@@ -18,6 +18,7 @@ Each project contains requirements, instructions, links to online learning and a
 
 ### Java
 [Java conversation app](java-conversation-app)  
+[Learning to handle arrays of Strings](handle-String-array)
 
 ### AWS Lambda
 [Take two numbers as input, add them together, output the result](AWS-Lambda-Sum)
